@@ -1,0 +1,27 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         consumo_litros   R-squared:                       0.650
+Model:                            OLS   Adj. R-squared:                  0.646
+Method:                 Least Squares   F-statistic:                     166.6
+Date:                Thu, 18 Sep 2025   Prob (F-statistic):           4.77e-61
+Time:                        19:33:30   Log-Likelihood:                -638.22
+No. Observations:                 273   AIC:                             1284.
+Df Residuals:                     269   BIC:                             1299.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+===================================================================================
+                      coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------
+const               6.9761      1.032      6.759      0.000       4.944       9.008
+temp_media          0.8147      0.048     17.070      0.000       0.721       0.909
+precipitacao_mm    -0.0707      0.014     -5.184      0.000      -0.098      -0.044
+final_de_semana     5.1737      0.351     14.760      0.000       4.484       5.864
+==============================================================================
+Omnibus:                       13.787   Durbin-Watson:                   1.981
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):                7.896
+Skew:                           0.244   Prob(JB):                       0.0193
+Kurtosis:                       2.325   Cond. No.                         149.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

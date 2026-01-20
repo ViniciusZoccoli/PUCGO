@@ -1,0 +1,10 @@
+start
+var x;
+var numa;
+write ("entre um numero");
+read numa;
+x:10;
+if (numa < x)
+write ("Unidade é:");
+write numa;
+end

@@ -1,0 +1,28 @@
+/* 
+   Programa de teste para o Analisador Léxico
+   Disciplina: Compiladores – AED Parte 2
+*/
+
+/* Palavra reservada start indica início do programa */
+start
+
+// Declaração de variáveis
+var x;        // variável simples
+var numa;     // outra variável
+
+// Escrita de uma frase
+write ("entre um numero");
+
+// Leitura de um valor para a variável numa
+read numa;
+
+// Atribuição de valor numérico
+x:10;
+
+// Estrutura condicional
+if (numa < x)
+    write ("Unidade é:");   // escreve uma frase
+    write numa;             // escreve o valor da variável
+
+/* Palavra reservada end indica fim do programa */
+end
